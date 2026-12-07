@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ihor Khamuliak — automation and AI for business</title>
+<title>Automation and AI for business | Ihor Khamuliak</title>
 <meta name="description" content="Case studies: AI assistants, auto-reports, auto-posting. Real systems with real numbers.">
 <link rel="canonical" href="https://khamuliak-automation.uk/en/portfolio">
-<meta property="og:title" content="Ihor Khamuliak — automation and AI for business">
+<meta property="og:title" content="Automation and AI for business | Ihor Khamuliak">
 <meta property="og:description" content="AI bots, auto-reports, auto-posting. Real systems with real numbers.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://khamuliak-automation.uk/en/portfolio">
@@ -158,7 +158,6 @@
     border-radius: var(--radius);
     padding: 20px;
   }
-  .card .ico { font-size: 22px; margin-bottom: 10px; }
   .card h3 { font-size: 16px; margin-bottom: 6px; }
   .card p { color: var(--text-dim); font-size: 14px; }
 
@@ -297,22 +296,18 @@
     <p class="sub">Typical problems I solve</p>
     <div class="grid">
       <div class="card">
-        <div class="ico">🤖</div>
         <h3>AI assistants in Telegram</h3>
         <p>A bot answers client questions 24/7, books appointments and sends reminders. You stop answering the same questions over and over.</p>
       </div>
       <div class="card">
-        <div class="ico">📊</div>
         <h3>Reports without hands</h3>
         <p>Data from ads, sales or CRM lands in a spreadsheet on schedule. Zero manual copy-paste.</p>
       </div>
       <div class="card">
-        <div class="ico">📣</div>
         <h3>Content on autopilot</h3>
         <p>Channels and socials that publish posts on their own: schedule, night mode, ad filters, daily reports to the owner.</p>
       </div>
       <div class="card">
-        <div class="ico">🔗</div>
         <h3>Integrations for your case</h3>
         <p>I connect services that don't talk to each other: Telegram, Google Sheets, CRM, messengers, APIs. n8n, Make, Python.</p>
       </div>
@@ -476,7 +471,16 @@
 
 </div>
 
-<footer>Ihor Khamuliak · Poznań · 2026</footer>
+<footer>Ihor Khamuliak · Poznań<span id="clk"></span> · 2026</footer>
+<script>
+  (function () {
+    var el = document.getElementById("clk");
+    var fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Warsaw", hour: "2-digit", minute: "2-digit" });
+    function tick() { el.textContent = ", " + fmt.format(new Date()); }
+    tick();
+    setInterval(tick, 30000);
+  })();
+</script>
 
 </body>
 </html>

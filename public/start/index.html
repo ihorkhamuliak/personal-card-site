@@ -36,8 +36,24 @@
   .lead { color: var(--text-dim); font-size: 15.5px; margin-bottom: 30px; }
 
   form { display: flex; flex-direction: column; gap: 16px; }
-  label { font-size: 14px; font-weight: 600; }
-  label span { color: var(--text-dim); font-weight: 400; }
+  .sentence { font-size: clamp(19px, 4.2vw, 23px); line-height: 2.2; }
+  .sentence input {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    margin: 0 2px;
+    padding: 0 2px;
+    background: transparent;
+    border: none;
+    border-bottom: 1.5px dashed var(--accent);
+    border-radius: 0;
+    color: var(--accent);
+    font-size: inherit;
+  }
+  .sentence .nw { white-space: nowrap; }
+  .sentence input:focus { border-bottom-style: solid; }
+  .sentence textarea { display: block; margin: 8px 0 4px; font-size: 15px; line-height: 1.5; min-height: 90px; }
+  input::placeholder, textarea::placeholder { color: var(--text-dim); opacity: 0.8; }
   input, textarea {
     width: 100%;
     margin-top: 6px;
@@ -98,18 +114,16 @@
   <p class="lead">Заповніть форму, відповім протягом дня: що можна автоматизувати, скільки це коштує і чи воно взагалі того варте. Чесно.</p>
 
   <form id="leadForm">
-    <label>Ваше ім'я <span>(як до вас звертатися)</span>
-      <input type="text" name="name" required maxlength="80" autocomplete="name">
-    </label>
-    <label>Чим займається ваш бізнес <span>(ніша, продукт, послуга)</span>
-      <input type="text" name="business" required maxlength="120">
-    </label>
-    <label>Що забирає найбільше часу вручну? <span>(опишіть своїми словами, а що з цим робити, підкажу)</span>
-      <textarea name="task" required maxlength="1500"></textarea>
-    </label>
-    <label>Як з вами зв'язатися <span>(Telegram, телефон або пошта)</span>
-      <input type="text" name="contact" required maxlength="120">
-    </label>
+    <p class="sentence">
+      Привіт, Ігоре! Мене звати
+      <span class="nw"><input type="text" name="name" required maxlength="80" autocomplete="name" size="11" placeholder="ваше ім'я" aria-label="Ваше ім'я">,</span>
+      мій бізнес:
+      <span class="nw"><input type="text" name="business" required maxlength="120" size="23" placeholder="ніша, продукт чи послуга" aria-label="Чим займається ваш бізнес">.</span>
+      Найбільше часу вручну забирає
+      <textarea name="task" required maxlength="1500" placeholder="опишіть своїми словами, а що з цим робити, підкажу" aria-label="Що забирає найбільше часу вручну"></textarea>
+      Зв'язатися зі мною:
+      <span class="nw"><input type="text" name="contact" required maxlength="120" size="27" placeholder="Telegram, телефон або пошта" aria-label="Як з вами зв'язатися">.</span>
+    </p>
     <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off">
     <button type="submit" id="sendBtn">Надіслати</button>
     <p class="note">Або одразу в Telegram: <a href="https://t.me/Ihor_0O">@Ihor_0O</a></p>

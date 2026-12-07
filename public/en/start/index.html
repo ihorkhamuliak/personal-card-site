@@ -36,8 +36,24 @@
   .lead { color: var(--text-dim); font-size: 15.5px; margin-bottom: 30px; }
 
   form { display: flex; flex-direction: column; gap: 16px; }
-  label { font-size: 14px; font-weight: 600; }
-  label span { color: var(--text-dim); font-weight: 400; }
+  .sentence { font-size: clamp(19px, 4.2vw, 23px); line-height: 2.2; }
+  .sentence input {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    margin: 0 2px;
+    padding: 0 2px;
+    background: transparent;
+    border: none;
+    border-bottom: 1.5px dashed var(--accent);
+    border-radius: 0;
+    color: var(--accent);
+    font-size: inherit;
+  }
+  .sentence .nw { white-space: nowrap; }
+  .sentence input:focus { border-bottom-style: solid; }
+  .sentence textarea { display: block; margin: 8px 0 4px; font-size: 15px; line-height: 1.5; min-height: 90px; }
+  input::placeholder, textarea::placeholder { color: var(--text-dim); opacity: 0.8; }
   input, textarea {
     width: 100%;
     margin-top: 6px;
@@ -98,18 +114,16 @@
   <p class="lead">Fill in the form and I'll reply within a day: what can be automated, what it costs and whether it's worth it at all. Honestly.</p>
 
   <form id="leadForm">
-    <label>Your name <span>(how should I address you)</span>
-      <input type="text" name="name" required maxlength="80" autocomplete="name">
-    </label>
-    <label>What does your business do <span>(niche, product, service)</span>
-      <input type="text" name="business" required maxlength="120">
-    </label>
-    <label>What eats the most time done by hand? <span>(describe it in your own words, I'll suggest what to do with it)</span>
-      <textarea name="task" required maxlength="1500"></textarea>
-    </label>
-    <label>How can I reach you <span>(Telegram, phone or email)</span>
-      <input type="text" name="contact" required maxlength="120">
-    </label>
+    <p class="sentence">
+      Hi Ihor! I'm
+      <input type="text" name="name" required maxlength="80" autocomplete="name" size="11" placeholder="your name" aria-label="Your name">
+      and my business is
+      <span class="nw"><input type="text" name="business" required maxlength="120" size="23" placeholder="niche, product or service" aria-label="What your business does">.</span>
+      What eats the most time by hand:
+      <textarea name="task" required maxlength="1500" placeholder="describe it in your own words, I'll suggest what to do with it" aria-label="What eats the most time by hand"></textarea>
+      You can reach me at
+      <span class="nw"><input type="text" name="contact" required maxlength="120" size="27" placeholder="Telegram, phone or email" aria-label="How to reach you">.</span>
+    </p>
     <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off">
     <button type="submit" id="sendBtn">Send</button>
     <p class="note">Or straight to Telegram: <a href="https://t.me/Ihor_0O">@Ihor_0O</a></p>

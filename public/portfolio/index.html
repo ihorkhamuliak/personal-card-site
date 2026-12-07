@@ -6,10 +6,10 @@
 <!-- Google Search Console ownership for the https://khamuliak-automation.uk/ property.
      Lives here because "/" is rewritten to this file; removing it un-verifies the site. -->
 <meta name="google-site-verification" content="cdaipTRGtgTFWtIIXafFLZuWVc5PQy0khSODC0zHOAk">
-<title>Ігор Хамуляк — автоматизація і AI для бізнесу</title>
+<title>Автоматизація і AI для бізнесу | Ігор Хамуляк</title>
 <meta name="description" content="Кейси: AI-асистенти, автозвіти, автопостинг. Системи, які працюють у клієнтів щодня.">
 <link rel="canonical" href="https://khamuliak-automation.uk/">
-<meta property="og:title" content="Ігор Хамуляк — автоматизація і AI для бізнесу">
+<meta property="og:title" content="Автоматизація і AI для бізнесу | Ігор Хамуляк">
 <meta property="og:description" content="AI-боти, автозвіти, автопостинг. Реальні системи, які працюють у клієнтів щодня.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://khamuliak-automation.uk/">
@@ -164,7 +164,6 @@
     border-radius: var(--radius);
     padding: 20px;
   }
-  .card .ico { font-size: 22px; margin-bottom: 10px; }
   .card h3 { font-size: 16px; margin-bottom: 6px; }
   .card p { color: var(--text-dim); font-size: 14px; }
 
@@ -307,22 +306,18 @@
     <p class="sub">Типові задачі, які закриваю</p>
     <div class="grid">
       <div class="card">
-        <div class="ico">🤖</div>
         <h3>AI-асистенти в Telegram</h3>
         <p>Бот відповідає на питання клієнтів 24/7, записує на послуги, нагадує про візит. Ви не відволікаєтесь на однакові питання.</p>
       </div>
       <div class="card">
-        <div class="ico">📊</div>
         <h3>Звіти без рук</h3>
         <p>Дані з реклами, продажів чи CRM самі збираються в таблицю за розкладом. Нуль ручного copy-paste.</p>
       </div>
       <div class="card">
-        <div class="ico">📣</div>
         <h3>Контент на автопілоті</h3>
         <p>Канали й соцмережі, які публікують пости самі: розклад, нічний режим, фільтри реклами, щоденні звіти власнику.</p>
       </div>
       <div class="card">
-        <div class="ico">🔗</div>
         <h3>Інтеграції під задачу</h3>
         <p>Зшиваю сервіси, які не дружать між собою: Telegram, Google Sheets, CRM, месенджери, API. n8n, Make, Python.</p>
       </div>
@@ -478,7 +473,16 @@
 
 </div>
 
-<footer>Ігор Хамуляк · Познань · 2026</footer>
+<footer>Ігор Хамуляк · Познань<span id="clk"></span> · 2026</footer>
+<script>
+  (function () {
+    var el = document.getElementById("clk");
+    var fmt = new Intl.DateTimeFormat("uk-UA", { timeZone: "Europe/Warsaw", hour: "2-digit", minute: "2-digit" });
+    function tick() { el.textContent = ", " + fmt.format(new Date()); }
+    tick();
+    setInterval(tick, 30000);
+  })();
+</script>
 
 </body>
 </html>
