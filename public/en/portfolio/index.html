@@ -273,7 +273,7 @@
     <div class="stats">
       <div class="stat">
         <div class="v">450,000+</div>
-        <div class="k">subscribers across 13 channels the system has run</div>
+        <div class="k">subscribers across 13 channels the system has run since launch</div>
       </div>
       <div class="stat">
         <div class="v">280</div>
@@ -288,7 +288,7 @@
         <div class="k">of manual copy-paste removed</div>
       </div>
     </div>
-    <p class="stats-note">Numbers from live client systems, not from a deck. <b>Those posts used to be written by hired copywriters.</b></p>
+    <p class="stats-note">Numbers from live client systems, not from a deck or a PDF.</p>
   </section>
 
   <section id="services">
@@ -321,6 +321,7 @@
     <div class="case">
       <h3>News Telegram channels on autopilot</h3>
       <p>Since launch the system has run <span class="num">13 client channels</span> on its own: posts around the clock, keeps the pace and night mode, keeps ads out of the feed. Together that is <span class="num">over 450,000 subscribers</span> and <span class="num">up to 280 posts a day</span> at peak. The biggest channel: over <span class="num">85,000 subscribers</span>, and on a hot day it puts out up to <span class="num">38 posts</span>. Those posts used to be written by hired copywriters. Now the client just gets an evening report.</p>
+      <p>What I improved in the last month: I moved the system to a different model and its cost dropped by about <span class="num">40%</span>, even with new checks added. In its first 3 days the photo filter screened out <span class="num">250 of 647</span> images with someone else's watermark. A weekly quality watchdog counts repeats (now <span class="num">0</span>) and keeps any text with a number that is not in the source out of the channel.</p>
       <div class="quote">
         <blockquote>
           <p>"Everything is running smoothly on the autoposting. Soon I'll need two more channels hooked up as well."</p>
@@ -333,20 +334,6 @@
         <a href="/portfolio/img/tg-feed-2.png" target="_blank"><img src="/portfolio/img/tg-feed-2.png" alt="Channel feed: posts go out on their own" loading="lazy"></a>
         <a href="/portfolio/img/tg-feed-1.png" target="_blank"><img src="/portfolio/img/tg-feed-1.png" alt="Channel feed: alerts and photo news" loading="lazy"></a>
         <a href="/portfolio/img/pruf-feed.png" target="_blank"><img src="/portfolio/img/pruf-feed.png" alt="Another client channel: the post went out on its own, 2100+ views" loading="lazy"></a>
-      </div>
-    </div>
-
-    <div class="case">
-      <h3>AI assistant for a workshop studio</h3>
-      <p>A pottery and floristry studio in Poznań was getting the same questions every day. I built a bot: it answers questions about the studio and prices, books workshop spots into a <span class="num">Google Sheet</span> and sends visit reminders. <b>This one is a portfolio build, not a system running in the client's business.</b> The template is open source, you can read the code.</p>
-      <div class="tags"><span class="tag">n8n</span><span class="tag">Claude API</span><span class="tag">Google Sheets</span></div>
-      <p style="margin: 10px 0 0;"><a class="gh" href="https://github.com/ihorkhamuliak/tg-bot-szablon">→ template on GitHub</a></p>
-      <div class="shots">
-        <a href="/portfolio/img/nat-dialog-1.png" target="_blank"><img src="/portfolio/img/nat-dialog-1.png" alt="The bot answers questions about the studio and prices" loading="lazy"></a>
-        <a href="/portfolio/img/nat-dialog-2.png" target="_blank"><img src="/portfolio/img/nat-dialog-2.png" alt="The bot books a workshop and confirms the reservation" loading="lazy"></a>
-      </div>
-      <div class="shot-wide">
-        <a href="/portfolio/img/nat-sheet.png" target="_blank"><img src="/portfolio/img/nat-sheet.png" alt="The booking lands in a Google Sheet automatically" loading="lazy"></a>
       </div>
     </div>
 
@@ -375,9 +362,10 @@
 
     <div class="case">
       <h3>My own LinkedIn on autopilot</h3>
-      <p>AI writes posts from my work notes, sends me a draft in Telegram for approval and publishes on schedule <span class="num">5 times a week</span>. I use the same thing I sell. The best post got <span class="num">almost 20,000 impressions</span> when I had about <span class="num">130 connections</span>: 98% of them came from outside my network. Another one got <span class="num">1,080</span>.</p>
+      <p>AI writes posts from my work notes, sends me a draft in Telegram for approval and publishes on schedule <span class="num">5 times a week</span>. I use the same thing I sell. The best post got <span class="num">almost 20,000 impressions</span> when I had about <span class="num">130 connections</span>: 98% of them came from outside my network. Another one got <span class="num">1,080</span>. On average a post gets <span class="num">~500 impressions</span>. Posts have been in English since July, and I picked the text model by comparing two of them on the same topics.</p>
       <div class="tags"><span class="tag">n8n</span><span class="tag">Claude API</span><span class="tag">LinkedIn API</span></div>
       <div class="shots">
+        <a href="/portfolio/img/li-analytics.png" target="_blank"><img src="/portfolio/img/li-analytics.png" alt="Analytics of the best post: 19,987 impressions, 98% outside my network" loading="lazy"></a>
         <a href="/portfolio/img/li-draft.png" target="_blank"><img src="/portfolio/img/li-draft.png" alt="Post draft in Telegram with approval buttons" loading="lazy"></a>
         <a href="/portfolio/img/li-post-scope.png" target="_blank"><img src="/portfolio/img/li-post-scope.png" alt="The same post published on LinkedIn" loading="lazy"></a>
         <a href="/portfolio/img/li-draft-kolokwia.png" target="_blank"><img src="/portfolio/img/li-draft-kolokwia.png" alt="Draft with a photo in Telegram" loading="lazy"></a>
@@ -387,11 +375,31 @@
 
     <div class="case">
       <h3>Job search on autopilot: 18,000+ postings</h3>
-      <p>My own bot collects postings from 10 job boards in Poland every day, drops the irrelevant ones with rules, and a model scores the rest against my profile. In total: <span class="num">18,199 postings</span> seen, <span class="num">2,897</span> scored by the model, <span class="num">88</span> ready application packages. <b>All 4 invitations to an interview or a test task came from postings the bot found.</b></p>
+      <p>My own bot collects postings from 10 job boards in Poland every day, drops the irrelevant ones with rules, and a model scores the rest against my profile. In total: <span class="num">18,199 postings</span> seen, <span class="num">2,897</span> scored by the model, <span class="num">88</span> ready application packages. <b>All 4 invitations to an interview or a test task came from postings the bot found.</b> For each posting the bot prepares a CV with the posting's keywords (7 of 9 matched in the example), a letter to the recruiter and a short LinkedIn note, and tells me what to brush up on before the interview. Scoring 50 postings with the model costs <span class="num">3 cents</span>.</p>
       <div class="tags"><span class="tag">Python</span><span class="tag">Claude API</span><span class="tag">SQLite</span><span class="tag">Telegram Bot API</span></div>
       <p style="margin: 10px 0 0;"><a class="gh" href="https://github.com/ihorkhamuliak/ai-job-matcher">→ core on GitHub</a></p>
+      <div class="shots">
+        <a href="/portfolio/img/job-card.png" target="_blank"><img src="/portfolio/img/job-card.png" alt="Posting card in Telegram: score 8/10, what matches and what is missing (in Ukrainian)" loading="lazy"></a>
+        <a href="/portfolio/img/job-package.png" target="_blank"><img src="/portfolio/img/job-package.png" alt="Application package: tailored CV, LinkedIn note and letter (in Ukrainian and Polish)" loading="lazy"></a>
+      </div>
+      <div class="shot-wide">
+        <a href="/portfolio/img/job-funnel.png" target="_blank"><img src="/portfolio/img/job-funnel.png" alt="Applications: 102 sent, 13 replies, 3 interviews" loading="lazy"></a>
+      </div>
     </div>
 
+    <div class="case">
+      <h3>AI assistant for a workshop studio</h3>
+      <p>A pottery and floristry studio in Poznań was getting the same questions every day. I built a bot: it answers questions about the studio and prices, books workshop spots into a <span class="num">Google Sheet</span> and sends visit reminders. <b>This one is a portfolio build, not a system running in the client's business.</b> The template is open source, you can read the code.</p>
+      <div class="tags"><span class="tag">n8n</span><span class="tag">Claude API</span><span class="tag">Google Sheets</span></div>
+      <p style="margin: 10px 0 0;"><a class="gh" href="https://github.com/ihorkhamuliak/tg-bot-szablon">→ template on GitHub</a></p>
+      <div class="shots">
+        <a href="/portfolio/img/nat-dialog-1.png" target="_blank"><img src="/portfolio/img/nat-dialog-1.png" alt="The bot answers questions about the studio and prices" loading="lazy"></a>
+        <a href="/portfolio/img/nat-dialog-2.png" target="_blank"><img src="/portfolio/img/nat-dialog-2.png" alt="The bot books a workshop and confirms the reservation" loading="lazy"></a>
+      </div>
+      <div class="shot-wide">
+        <a href="/portfolio/img/nat-sheet.png" target="_blank"><img src="/portfolio/img/nat-sheet.png" alt="The booking lands in a Google Sheet automatically" loading="lazy"></a>
+      </div>
+    </div>
 
     <div class="case">
       <h3>Website leads that never get lost</h3>
